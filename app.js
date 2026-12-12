@@ -26,10 +26,38 @@
     const d = new Date(iso + "T12:00:00");
     return JOURS[d.getDay()] + " " + d.getDate() + " " + MOIS[d.getMonth()] + " " + d.getFullYear();
   }
+  // Ordre aléatoire mais stable : chaque série de 10 jours mélange les 10 messages,
+  // sans jamais répéter le même message deux jours de suite (même d'une série à l'autre).
+  function hasard(graine) {
+    let x = (graine * 2654435761 + 12345) >>> 0;
+    return function () {
+      x ^= x << 13; x >>>= 0; x ^= x >>> 17; x ^= x << 5; x >>>= 0;
+      return x / 4294967296;
+    };
+  }
+  const SERIES = [];
+  function serie(k) {
+    while (SERIES.length <= k) {
+      const n = SERIES.length;
+      const r = hasard(n + 1);
+      const ordre = HUMOUR.map((_, i) => i);
+      for (let i = ordre.length - 1; i > 0; i--) {
+        const j = Math.floor(r() * (i + 1));
+        [ordre[i], ordre[j]] = [ordre[j], ordre[i]];
+      }
+      const prec = n > 0 ? SERIES[n - 1][HUMOUR.length - 1] : -1;
+      if (ordre[0] === prec) [ordre[0], ordre[1]] = [ordre[1], ordre[0]];
+      SERIES.push(ordre);
+    }
+    return SERIES[k];
+  }
   function humour(iso) {
-    let h = 0;
-    for (const c of iso) h = (h * 31 + c.charCodeAt(0)) >>> 0;
-    return HUMOUR[h % HUMOUR.length];
+    const ref = Date.UTC(2026, 11, 13);
+    const p = iso.split("-").map(Number);
+    let i = Math.round((Date.UTC(p[0], p[1] - 1, p[2]) - ref) / 86400000);
+    const n = HUMOUR.length;
+    i = ((i % (n * 1000)) + n * 1000) % (n * 1000);
+    return HUMOUR[serie(Math.floor(i / n))[i % n]];
   }
   function etoiles(n) {
     n = Math.max(0, Math.min(5, Math.round(n || 0)));
