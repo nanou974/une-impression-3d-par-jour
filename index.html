@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Une impression 3D par jour</title>
+  <meta name="description" content="Chaque jour, une petite impression 3D utile, imprimée pour de vrai, présentée comme une fiche recette.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧵</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="entete">
+    <a href="./" class="logo">Une impression 3D <span>par jour</span></a>
+    <p class="sous-titre">Une petite pièce utile chaque jour, imprimée pour de vrai sur un petit budget de filament.</p>
+  </header>
+
+  <main>
+    <section id="fiche" class="fiche" aria-live="polite">
+      <p class="chargement">Chargement du modèle du jour…</p>
+    </section>
+
+    <section class="archive">
+      <h2>Les jours précédents</h2>
+      <div id="archive" class="grille"></div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <p>Les modèles appartiennent à leurs créateurs : chaque fiche renvoie vers leur page d'origine. Les photos sont celles de mes propres impressions.</p>
+    <p>Imprimé principalement en PETG sur une Sidewinder X4 Plus.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
