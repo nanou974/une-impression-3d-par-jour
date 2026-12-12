@@ -1,5 +1,27 @@
 {
   "debut": "2026-12-13",
   "lancement": "dimanche 13 décembre à 9 h",
-  "jours": []
+  "jours": [
+    {
+      "date": "2026-12-13",
+      "titre": "Pince à sachet à charnière imprimée en place",
+      "utilite": "Referme proprement les paquets de chips, de café ou de croquettes. Les charnières sortent de l'imprimante déjà montées, sans assemblage.",
+      "lien": "https://www.printables.com/model/83628-print-in-place-bag-clip",
+      "source": "Printables",
+      "createur": "neoyarus",
+      "licence": "CC BY-SA",
+      "matiere": "PETG",
+      "temps_estime": "2 h (pinces 10 cm + 14 cm)",
+      "temps_final": null,
+      "difficulte": 2,
+      "reglages": [
+        "Fichiers « 10 cm bag clip » et « 14 cm bag clip » sur le même plateau",
+        "Couche 0,3 mm, buse 0,4 mm",
+        "Sans supports ni bordure",
+        "Environ 31 g de PETG",
+        "Première couche bien réglée : la charnière doit pouvoir tourner"
+      ],
+      "photos": []
+    }
+  ]
 }
