@@ -74,8 +74,8 @@ main { max-width: 960px; margin: 0 auto; padding: 0 1.25rem 3rem; }
 .calendrier { background: var(--carte); border: 1px solid var(--trait); border-radius: var(--rayon); padding: 1.1rem 1.25rem 1rem; margin-top: 1.5rem; max-width: 420px; }
 .cal-entete { display: flex; align-items: center; justify-content: space-between; }
 .cal-entete h2 { font-size: 1.1rem; margin: 0; text-transform: capitalize; }
-.cal-entete button { width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--trait); background: var(--fond); font-size: 1.3rem; line-height: 1; cursor: pointer; color: var(--encre); }
-.cal-entete button:disabled { opacity: .3; cursor: default; }
+#cal-prec, #cal-suiv { width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--trait); background: var(--fond); font-size: 1.3rem; line-height: 1; cursor: pointer; color: var(--encre); }
+#cal-prec:disabled, #cal-suiv:disabled { opacity: .3; cursor: default; }
 .cal-jours-semaine, .cal-grille { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; text-align: center; }
 .cal-jours-semaine { margin: .8rem 0 .3rem; font-size: .72rem; color: var(--doux); text-transform: uppercase; }
 .cal-grille a, .cal-grille span { aspect-ratio: 1; display: flex; align-items: center; justify-content: center; border-radius: 9px; font-size: .92rem; text-decoration: none; color: var(--encre); position: relative; }
@@ -92,8 +92,8 @@ main { max-width: 960px; margin: 0 auto; padding: 0 1.25rem 3rem; }
 .pastille { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-left: .5rem; }
 .pastille.imprime { background: #2f7a35; margin-left: 0; }
 .pastille.en-cours { background: var(--accent); }
-.cal-lien { background: none; border: none; font: inherit; font-weight: 700; color: var(--encre); cursor: pointer; padding: .1rem .3rem; border-radius: 6px; text-transform: capitalize; }
-.cal-lien:hover { background: var(--accent-clair); color: var(--accent); }
+.cal-entete .cal-lien { background: none; border: none; font: inherit; font-weight: 700; color: var(--encre); cursor: pointer; padding: .1rem .3rem; border-radius: 6px; text-transform: capitalize; }
+.cal-entete .cal-lien:hover { background: var(--accent-clair); color: var(--accent); }
 .cal-grille.cal-choix { grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: .8rem; }
 .cal-grille.cal-choix button, .cal-grille.cal-choix span { aspect-ratio: auto; padding: .8rem 0; border-radius: 10px; border: none; font: inherit; font-weight: 600; background: var(--fond); color: var(--encre); cursor: pointer; text-transform: capitalize; display: block; }
 .cal-grille.cal-choix span.inactif { background: none; color: var(--trait); cursor: default; }
