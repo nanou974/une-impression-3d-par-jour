@@ -13,6 +13,7 @@
     { e: "🤖", t: "L'imprimante a demandé un jour de RTT. Elle revient demain, promis." }
   ];
   const MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
+  const MOIS_COURTS = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."];
   const JOURS = ["dimanche", "lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi"];
 
   function esc(s) {
@@ -96,27 +97,69 @@
     const grille = document.getElementById("cal-grille");
     const prec = document.getElementById("cal-prec");
     const suiv = document.getElementById("cal-suiv");
+    let vue = "jours"; // jours | mois | annees
+    const semaine = document.querySelector(".cal-jours-semaine");
+    function enMois(d) { return new Date(d.getFullYear(), d.getMonth(), 1, 12); }
+    function borner(d) { return d < min ? enMois(min) : (d > max ? enMois(max) : d); }
     function dessiner() {
-      titre.textContent = MOIS[mois.getMonth()] + " " + mois.getFullYear();
-      prec.disabled = mois <= min;
-      suiv.disabled = mois >= max;
-      const decalage = (mois.getDay() + 6) % 7;
-      const nb = new Date(mois.getFullYear(), mois.getMonth() + 1, 0).getDate();
-      let h = "";
-      for (let i = 0; i < decalage; i++) h += "<span></span>";
-      for (let n = 1; n <= nb; n++) {
-        const d = iso(new Date(mois.getFullYear(), mois.getMonth(), n, 12));
-        const auj = d === today ? " aujourdhui" : "";
-        if (d < debut || d > today) { h += '<span class="inactif' + auj + '">' + n + "</span>"; continue; }
-        const j = parDate[d];
-        const etat = j ? (j.photos && j.photos.length ? " imprime" : " en-cours") : "";
-        const titreJ = j ? esc(j.titre) : "Pas d'impression";
-        h += '<a href="?jour=' + d + '" class="' + etat + auj + (d === choisi ? " choisi" : "") + '" title="' + titreJ + '">' + n + "</a>";
+      grille.className = "cal-grille" + (vue === "jours" ? "" : " cal-choix");
+      semaine.style.display = vue === "jours" ? "" : "none";
+      if (vue === "jours") {
+        titre.innerHTML = '<button type="button" class="cal-lien" data-vue="mois">' + MOIS[mois.getMonth()] + '</button> <button type="button" class="cal-lien" data-vue="annees">' + mois.getFullYear() + "</button>";
+        prec.disabled = mois <= min;
+        suiv.disabled = mois >= max;
+        const decalage = (mois.getDay() + 6) % 7;
+        const nb = new Date(mois.getFullYear(), mois.getMonth() + 1, 0).getDate();
+        let h = "";
+        for (let i = 0; i < decalage; i++) h += "<span></span>";
+        for (let n = 1; n <= nb; n++) {
+          const d = iso(new Date(mois.getFullYear(), mois.getMonth(), n, 12));
+          const auj = d === today ? " aujourdhui" : "";
+          if (d < debut || d > today) { h += '<span class="inactif' + auj + '">' + n + "</span>"; continue; }
+          const j = parDate[d];
+          const etat = j ? (j.photos && j.photos.length ? " imprime" : " en-cours") : "";
+          const titreJ = j ? esc(j.titre) : "Pas d'impression";
+          h += '<a href="?jour=' + d + '" class="' + etat + auj + (d === choisi ? " choisi" : "") + '" title="' + titreJ + '">' + n + "</a>";
+        }
+        grille.innerHTML = h;
+      } else if (vue === "mois") {
+        const an = mois.getFullYear();
+        titre.innerHTML = '<button type="button" class="cal-lien" data-vue="annees">' + an + "</button>";
+        prec.disabled = an <= min.getFullYear();
+        suiv.disabled = an >= max.getFullYear();
+        let h = "";
+        for (let m = 0; m < 12; m++) {
+          const d = new Date(an, m, 1, 12);
+          const ok = d >= min && d <= max;
+          h += ok
+            ? '<button type="button" data-mois="' + m + '" class="' + (m === mois.getMonth() ? "choisi" : "") + '">' + MOIS_COURTS[m] + "</button>"
+            : '<span class="inactif">' + MOIS_COURTS[m] + "</span>";
+        }
+        grille.innerHTML = h;
+      } else {
+        const a0 = min.getFullYear(), a1 = max.getFullYear();
+        titre.textContent = a0 === a1 ? String(a0) : a0 + " – " + a1;
+        prec.disabled = true;
+        suiv.disabled = true;
+        let h = "";
+        for (let an = a0; an <= a1; an++) h += '<button type="button" data-annee="' + an + '" class="' + (an === mois.getFullYear() ? "choisi" : "") + '">' + an + "</button>";
+        grille.innerHTML = h;
       }
-      grille.innerHTML = h;
     }
-    prec.onclick = () => { mois = new Date(mois.getFullYear(), mois.getMonth() - 1, 1, 12); dessiner(); };
-    suiv.onclick = () => { mois = new Date(mois.getFullYear(), mois.getMonth() + 1, 1, 12); dessiner(); };
+    titre.onclick = e => { const v = e.target.dataset && e.target.dataset.vue; if (v) { vue = v; dessiner(); } };
+    grille.onclick = e => {
+      const t = e.target;
+      if (t.dataset.mois) { mois = new Date(mois.getFullYear(), +t.dataset.mois, 1, 12); vue = "jours"; dessiner(); }
+      else if (t.dataset.annee) { mois = borner(new Date(+t.dataset.annee, mois.getMonth(), 1, 12)); vue = "mois"; dessiner(); }
+    };
+    prec.onclick = () => {
+      mois = vue === "mois" ? borner(new Date(mois.getFullYear() - 1, mois.getMonth(), 1, 12)) : new Date(mois.getFullYear(), mois.getMonth() - 1, 1, 12);
+      dessiner();
+    };
+    suiv.onclick = () => {
+      mois = vue === "mois" ? borner(new Date(mois.getFullYear() + 1, mois.getMonth(), 1, 12)) : new Date(mois.getFullYear(), mois.getMonth() + 1, 1, 12);
+      dessiner();
+    };
     dessiner();
   }
 

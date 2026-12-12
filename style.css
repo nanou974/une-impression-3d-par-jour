@@ -92,3 +92,10 @@ main { max-width: 960px; margin: 0 auto; padding: 0 1.25rem 3rem; }
 .pastille { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-left: .5rem; }
 .pastille.imprime { background: #2f7a35; margin-left: 0; }
 .pastille.en-cours { background: var(--accent); }
+.cal-lien { background: none; border: none; font: inherit; font-weight: 700; color: var(--encre); cursor: pointer; padding: .1rem .3rem; border-radius: 6px; text-transform: capitalize; }
+.cal-lien:hover { background: var(--accent-clair); color: var(--accent); }
+.cal-grille.cal-choix { grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: .8rem; }
+.cal-grille.cal-choix button, .cal-grille.cal-choix span { aspect-ratio: auto; padding: .8rem 0; border-radius: 10px; border: none; font: inherit; font-weight: 600; background: var(--fond); color: var(--encre); cursor: pointer; text-transform: capitalize; display: block; }
+.cal-grille.cal-choix span.inactif { background: none; color: var(--trait); cursor: default; }
+.cal-grille.cal-choix button:hover { outline: 2px solid var(--accent); }
+.cal-grille.cal-choix button.choisi { background: var(--accent); color: #fff; }
