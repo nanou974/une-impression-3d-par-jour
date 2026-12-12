@@ -10,7 +10,9 @@
     { e: "🧵", t: "La bobine fait grève : elle réclame plus de PETG et moins d'humidité." },
     { e: "⏳", t: "Impression en cours… ou pas. Le suspense fait partie du charme de l'impression 3D." },
     { e: "🐌", t: "L'imprimante a choisi le mode « vitesse escargot » aujourd'hui. La qualité, ça se mérite." },
-    { e: "🤖", t: "L'imprimante a demandé un jour de RTT. Elle revient demain, promis." }
+    { e: "🤖", t: "L'imprimante a demandé un jour de RTT. Elle revient demain, promis." },
+    { e: "👨‍🔧", t: "Le papa des imprimantes est introuvable : on l'a vu partir avec une clé Allen entre les dents en marmonnant « c'est sûrement le Z-offset »." },
+    { e: "☕", t: "Le technicien est en pause café prolongée. Officiellement, il « laisse refroidir la buse ». Officieusement, il finit le paquet de biscuits." }
   ];
   const MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
   const MOIS_COURTS = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."];
