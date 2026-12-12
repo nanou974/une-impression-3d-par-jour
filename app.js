@@ -82,23 +82,67 @@
     return '<a class="carte" href="?jour=' + esc(j.date) + '"><div class="mini">' + mini + '</div><div class="texte"><small>' + dateLongue(j.date) + "</small><strong>" + esc(j.titre) + "</strong></div></a>";
   }
 
+  function iso(d) {
+    return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+  }
+  function calendrier(jours, debut, today, choisi) {
+    const parDate = {};
+    jours.forEach(j => { parDate[j.date] = j; });
+    const min = new Date(debut.slice(0, 7) + "-01T12:00:00");
+    const maxRef = today >= debut ? today : debut;
+    const max = new Date(maxRef.slice(0, 7) + "-01T12:00:00");
+    let mois = new Date(((choisi || maxRef).slice(0, 7)) + "-01T12:00:00");
+    const titre = document.getElementById("cal-titre");
+    const grille = document.getElementById("cal-grille");
+    const prec = document.getElementById("cal-prec");
+    const suiv = document.getElementById("cal-suiv");
+    function dessiner() {
+      titre.textContent = MOIS[mois.getMonth()] + " " + mois.getFullYear();
+      prec.disabled = mois <= min;
+      suiv.disabled = mois >= max;
+      const decalage = (mois.getDay() + 6) % 7;
+      const nb = new Date(mois.getFullYear(), mois.getMonth() + 1, 0).getDate();
+      let h = "";
+      for (let i = 0; i < decalage; i++) h += "<span></span>";
+      for (let n = 1; n <= nb; n++) {
+        const d = iso(new Date(mois.getFullYear(), mois.getMonth(), n, 12));
+        const auj = d === today ? " aujourdhui" : "";
+        if (d < debut || d > today) { h += '<span class="inactif' + auj + '">' + n + "</span>"; continue; }
+        const j = parDate[d];
+        const etat = j ? (j.photos && j.photos.length ? " imprime" : " en-cours") : "";
+        const titreJ = j ? esc(j.titre) : "Pas d'impression";
+        h += '<a href="?jour=' + d + '" class="' + etat + auj + (d === choisi ? " choisi" : "") + '" title="' + titreJ + '">' + n + "</a>";
+      }
+      grille.innerHTML = h;
+    }
+    prec.onclick = () => { mois = new Date(mois.getFullYear(), mois.getMonth() - 1, 1, 12); dessiner(); };
+    suiv.onclick = () => { mois = new Date(mois.getFullYear(), mois.getMonth() + 1, 1, 12); dessiner(); };
+    dessiner();
+  }
+
   fetch("jours.json", { cache: "no-store" })
     .then(r => r.json())
     .then(data => {
       const today = aujourdhui();
       const jours = (data.jours || []).filter(j => j.date <= today).sort((a, b) => b.date.localeCompare(a.date));
+      const debut = data.debut || "2026-12-13";
       const demande = new URLSearchParams(location.search).get("jour");
-      const courant = jours.find(j => j.date === demande) || jours[0];
+      const valide = demande && /^\d{4}-\d{2}-\d{2}$/.test(demande) && demande >= debut && demande <= today;
+      const courant = jours.find(j => j.date === demande) || (valide ? null : jours[0]);
       const zone = document.getElementById("fiche");
-      if (!courant) {
-        zone.innerHTML = '<div class="attente" style="padding:3rem"><span class="emoji">🚀</span><p>Le tout premier modèle arrive ' + esc(data.lancement || "très bientôt") + ". L'imprimante préchauffe déjà.</p></div>";
-      } else {
+      if (courant) {
         zone.innerHTML = fiche(courant);
         document.title = courant.titre + " · Une impression 3D par jour";
         zone.querySelectorAll(".vignettes button").forEach(b => b.addEventListener("click", () => {
           document.getElementById("photo-principale").src = courant.photos[+b.dataset.i];
         }));
+      } else if (valide) {
+        const m = humour(demande);
+        zone.innerHTML = '<div class="attente" style="padding:3rem"><span class="emoji">' + m.e + '</span><p><strong>' + dateLongue(demande) + "</strong> : pas d'impression ce jour-là. " + esc(m.t) + "</p></div>";
+      } else {
+        zone.innerHTML = '<div class="attente" style="padding:3rem"><span class="emoji">🚀</span><p>Le tout premier modèle arrive ' + esc(data.lancement || "très bientôt") + ". L'imprimante préchauffe déjà.</p></div>";
       }
+      calendrier(jours, debut, today, courant ? courant.date : (valide ? demande : null));
       const autres = jours.filter(j => j !== courant);
       document.getElementById("archive").innerHTML = autres.length
         ? autres.map(carte).join("")

@@ -70,3 +70,25 @@ main { max-width: 960px; margin: 0 auto; padding: 0 1.25rem 3rem; }
 .chargement { padding: 2rem; color: var(--doux); }
 
 .pied { max-width: 960px; margin: 0 auto; padding: 1.5rem 1.25rem 3rem; color: var(--doux); font-size: .85rem; border-top: 1px solid var(--trait); }
+
+.calendrier { background: var(--carte); border: 1px solid var(--trait); border-radius: var(--rayon); padding: 1.1rem 1.25rem 1rem; margin-top: 1.5rem; max-width: 420px; }
+.cal-entete { display: flex; align-items: center; justify-content: space-between; }
+.cal-entete h2 { font-size: 1.1rem; margin: 0; text-transform: capitalize; }
+.cal-entete button { width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--trait); background: var(--fond); font-size: 1.3rem; line-height: 1; cursor: pointer; color: var(--encre); }
+.cal-entete button:disabled { opacity: .3; cursor: default; }
+.cal-jours-semaine, .cal-grille { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; text-align: center; }
+.cal-jours-semaine { margin: .8rem 0 .3rem; font-size: .72rem; color: var(--doux); text-transform: uppercase; }
+.cal-grille a, .cal-grille span { aspect-ratio: 1; display: flex; align-items: center; justify-content: center; border-radius: 9px; font-size: .92rem; text-decoration: none; color: var(--encre); position: relative; }
+.cal-grille span.inactif { color: var(--trait); }
+.cal-grille a { background: var(--fond); font-weight: 600; }
+.cal-grille a:hover { outline: 2px solid var(--accent); }
+.cal-grille a.imprime::after, .cal-grille a.en-cours::after { content: ""; position: absolute; bottom: 5px; width: 6px; height: 6px; border-radius: 50%; }
+.cal-grille a.imprime::after { background: #2f7a35; }
+.cal-grille a.en-cours::after { background: var(--accent); }
+.cal-grille a.choisi { background: var(--accent); color: #fff; }
+.cal-grille a.choisi::after { background: #fff; }
+.cal-grille .aujourdhui { box-shadow: inset 0 0 0 2px var(--encre); }
+.cal-legende { font-size: .8rem; color: var(--doux); margin: .7rem 0 0; display: flex; align-items: center; gap: .35rem; }
+.pastille { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-left: .5rem; }
+.pastille.imprime { background: #2f7a35; margin-left: 0; }
+.pastille.en-cours { background: var(--accent); }

@@ -19,6 +19,17 @@
       <p class="chargement">Chargement du modèle du jour…</p>
     </section>
 
+    <section class="calendrier" aria-label="Choisir un jour">
+      <div class="cal-entete">
+        <button type="button" id="cal-prec" aria-label="Mois précédent">‹</button>
+        <h2 id="cal-titre"></h2>
+        <button type="button" id="cal-suiv" aria-label="Mois suivant">›</button>
+      </div>
+      <div class="cal-jours-semaine"><span>lun</span><span>mar</span><span>mer</span><span>jeu</span><span>ven</span><span>sam</span><span>dim</span></div>
+      <div id="cal-grille" class="cal-grille"></div>
+      <p class="cal-legende"><span class="pastille imprime"></span> imprimé <span class="pastille en-cours"></span> en cours</p>
+    </section>
+
     <section class="archive">
       <h2>Les jours précédents</h2>
       <div id="archive" class="grille"></div>
