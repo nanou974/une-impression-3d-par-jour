@@ -22,6 +22,26 @@
         "Laisser refroidir avant de l'utiliser"
       ],
       "photos": []
+    },
+    {
+      "date": "2026-12-14",
+      "titre": "Support de téléphone en nid d'abeille",
+      "utilite": "Tient le téléphone debout sur le bureau ou la table de chevet, avec un passage pour le câble : on peut le recharger tout en regardant l'écran.",
+      "lien": "https://www.printables.com/model/187125-phone-stand",
+      "source": "Printables",
+      "createur": "PlatinumStars",
+      "licence": "CC BY-NC",
+      "matiere": "PETG",
+      "temps_estime": "environ 2 h",
+      "temps_final": null,
+      "difficulte": 2,
+      "reglages": [
+        "Fichier « Phone Stand thicker » (parois plus solides)",
+        "Imprimer couché sur le côté : pas besoin de supports",
+        "Couche 0,2 mm, 3 parois, remplissage 15 %",
+        "Grand téléphone : agrandir à 110 %"
+      ],
+      "photos": []
     }
   ]
 }
