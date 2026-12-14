@@ -51,6 +51,26 @@
         "photos/2026-12-14-4.jpg",
         "photos/2026-12-14-1.jpg"
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "titre": "Crochet à casque sous le bureau, avec vis de serrage",
+      "utilite": "Range le casque sous le plateau du bureau : il ne traîne plus sur la table. Se serre avec une vis imprimée, sans percer le meuble.",
+      "lien": "https://www.printables.com/model/638232-headphones-hanger-under-desk-mount-with-screw-clam",
+      "source": "Printables",
+      "createur": "JohnMartin",
+      "licence": "CC BY-NC-SA",
+      "matiere": "PETG",
+      "temps_estime": "environ 2 h",
+      "temps_final": null,
+      "difficulte": 2,
+      "reglages": [
+        "2 pièces sur le même plateau : MainBody.stl et LockingScrew.stl",
+        "Mesurer d'abord l'épaisseur du bureau : 36 mm maximum (sinon version remix 35-55 mm)",
+        "Couche 0,2 mm pour un filetage propre, 4 parois, remplissage 25 %",
+        "Supports seulement si le trancheur signale une zone critique"
+      ],
+      "photos": []
     }
   ]
 }
