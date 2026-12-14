@@ -36,15 +36,18 @@
       "licence": "CC BY-NC",
       "matiere": "PETG",
       "temps_estime": "environ 2 h",
-      "temps_final": null,
+      "temps_final": "1 h 22",
       "difficulte": 2,
       "reglages": [
         "Fichier « Phone Stand thicker » (parois plus solides)",
-        "Imprimer couché sur le côté : pas besoin de supports",
-        "Couche 0,2 mm, 3 parois, remplissage 15 %",
+        "Debout sur le côté, profil en « Z » vu du dessus",
+        "Supports : « critical regions only » (un seul petit arbre sous le rebord)",
+        "Couche 0,28 mm, profil Standard, environ 42 g",
         "Grand téléphone : agrandir à 110 %"
       ],
-      "photos": []
+      "photos": [
+        "photos/2026-12-14-1.jpg"
+      ]
     }
   ]
 }
