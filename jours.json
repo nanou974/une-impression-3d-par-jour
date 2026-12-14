@@ -54,21 +54,22 @@
     },
     {
       "date": "2026-12-15",
-      "titre": "Clips de bobine de filament",
-      "utilite": "Bloquent le bout du filament sur la bobine : fini les bobines qui se déroulent et s'emmêlent entre deux impressions. Un clip par bobine, à garder près des imprimantes.",
-      "lien": "https://www.printables.com/model/1312700-filament-spool-clip-v2-thicker-walls",
+      "titre": "Capot d'extrudeur ventilé pour Sidewinder X4 Plus",
+      "utilite": "Remplace ou protège le capot de l'extrudeur de la Sidewinder X4 Plus, avec une meilleure ventilation pour garder l'extrudeur au frais pendant les longues impressions.",
+      "lien": "https://www.printables.com/model/1439405-artillery-sidewinder-x4-pro-plus-extruder-cover",
       "source": "Printables",
-      "createur": "vg1",
-      "licence": "CC BY-NC-ND",
+      "createur": "Coonat",
+      "licence": "CC BY-NC",
       "matiere": "PETG",
-      "temps_estime": "environ 1 h (lot de 12 clips)",
+      "temps_estime": "environ 2 h",
       "temps_final": null,
-      "difficulte": 1,
+      "difficulte": 3,
       "reglages": [
-        "Fichier « klips v2 », dupliqué une douzaine de fois sur le plateau",
-        "Couche 0,2 mm, 3 parois, remplissage 20 %",
-        "Sans supports",
-        "Tester d'abord 1 clip sur une de tes bobines avant de lancer le lot (sinon versions V3 à V6 sur la même page)"
+        "Fichier « Artillery x4 Plus EXT case 01 »",
+        "PETG recommandé par le créateur (résiste à la chaleur de l'extrudeur)",
+        "Couche 0,2 mm, 4 parois, remplissage 25 %",
+        "Supports en mode « critical regions only », vérifier l'aperçu",
+        "Fixation : inserts filetés M3 à chaud (fer à souder)"
       ],
       "photos": []
     }
