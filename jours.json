@@ -54,21 +54,21 @@
     },
     {
       "date": "2026-12-15",
-      "titre": "Crochet à casque sous le bureau, avec vis de serrage",
-      "utilite": "Range le casque sous le plateau du bureau : il ne traîne plus sur la table. Se serre avec une vis imprimée, sans percer le meuble.",
-      "lien": "https://www.printables.com/model/638232-headphones-hanger-under-desk-mount-with-screw-clam",
+      "titre": "Clips de bobine de filament",
+      "utilite": "Bloquent le bout du filament sur la bobine : fini les bobines qui se déroulent et s'emmêlent entre deux impressions. Un clip par bobine, à garder près des imprimantes.",
+      "lien": "https://www.printables.com/model/1312700-filament-spool-clip-v2-thicker-walls",
       "source": "Printables",
-      "createur": "JohnMartin",
-      "licence": "CC BY-NC-SA",
+      "createur": "vg1",
+      "licence": "CC BY-NC-ND",
       "matiere": "PETG",
-      "temps_estime": "environ 2 h",
+      "temps_estime": "environ 1 h (lot de 12 clips)",
       "temps_final": null,
-      "difficulte": 2,
+      "difficulte": 1,
       "reglages": [
-        "2 pièces sur le même plateau : MainBody.stl et LockingScrew.stl",
-        "Mesurer d'abord l'épaisseur du bureau : 36 mm maximum (sinon version remix 35-55 mm)",
-        "Couche 0,2 mm pour un filetage propre, 4 parois, remplissage 25 %",
-        "Supports seulement si le trancheur signale une zone critique"
+        "Fichier « klips v2 », dupliqué une douzaine de fois sur le plateau",
+        "Couche 0,2 mm, 3 parois, remplissage 20 %",
+        "Sans supports",
+        "Tester d'abord 1 clip sur une de tes bobines avant de lancer le lot (sinon versions V3 à V6 sur la même page)"
       ],
       "photos": []
     }
