@@ -54,22 +54,21 @@
     },
     {
       "date": "2026-12-15",
-      "titre": "Capot ventilé du moteur X pour Sidewinder X4 Plus",
-      "utilite": "Protège le moteur de l'axe X tout en le ventilant, et il est dessiné pour que l'extrudeur ne vienne pas taper dedans (fini le petit bruit agaçant en bout de course).",
-      "lien": "https://makerworld.com/en/models/1109148-artillery-sidewinder-x4-pro-plus-x-motor-cover",
-      "source": "MakerWorld",
-      "createur": "xCzupakabrax",
+      "titre": "Support de webcam sur le portique X de la Sidewinder X4",
+      "utilite": "Fixe la webcam sur le portique X : elle suit la hauteur d'impression et filme enfin la pièce en cours, au lieu du dessous du plateau. Idéal pour surveiller les impressions depuis Fluidd.",
+      "lien": "https://www.printables.com/model/786425-artillery-sidewinder-x4-x-gantry-camera-mount-sw-x",
+      "source": "Printables",
+      "createur": "waintdeir",
       "licence": "CC BY-NC-SA",
       "matiere": "PETG",
-      "temps_estime": "environ 1 h 15 (+10 à 20 % sur la Sidewinder)",
+      "temps_estime": "environ 1 h 30",
       "temps_final": null,
       "difficulte": 2,
       "reglages": [
-        "Fichier « X-motor cover Artillery Sidewinder X4 Pro » (compatible Plus)",
-        "PETG : mieux que le PLA près d'un moteur qui chauffe",
-        "Couche 0,2 mm, 3 parois, remplissage 15 %",
-        "Supports en « critical regions only », vérifier l'aperçu",
-        "Environ 19 g"
+        "2 pièces : « NebulaMount-X4-Long_v1 » (bras de 100 mm, meilleure vue) + « NebulaScrew_v1 » (vis de la caméra)",
+        "Caméra avec pas de vis photo 1/4\" (type Logitech C920 ou Creality Nebula)",
+        "Assez de parois pour que la coque autour de la poutre X soit pleine (5 parois)",
+        "Couche 0,2 mm, sans supports"
       ],
       "photos": []
     }
