@@ -12,7 +12,7 @@
       "licence": "CC BY-NC-ND",
       "matiere": "PETG",
       "temps_estime": "environ 1 h 30 (lot de 5 pinces)",
-      "temps_final": null,
+      "temps_final": "27 min (1 pince)",
       "difficulte": 1,
       "reglages": [
         "5 pinces sur le même plateau (5,2 g chacune)",
@@ -21,7 +21,10 @@
         "Sans supports",
         "Laisser refroidir avant de l'utiliser"
       ],
-      "photos": []
+      "photos": [
+        "photos/2026-12-13-1.jpg",
+        "photos/2026-12-13-2.jpg"
+      ]
     },
     {
       "date": "2026-12-14",
