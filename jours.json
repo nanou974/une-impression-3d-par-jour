@@ -54,21 +54,22 @@
     },
     {
       "date": "2026-12-15",
-      "titre": "Support de webcam sur le portique X de la Sidewinder X4",
-      "utilite": "Fixe la webcam sur le portique X : elle suit la hauteur d'impression et filme enfin la pièce en cours, au lieu du dessous du plateau. Idéal pour surveiller les impressions depuis Fluidd.",
+      "type": "modelisation",
+      "titre": "Modélisation : berceau pour webcam Hercules sur le portique X",
+      "utilite": "La webcam Hercules n'a pas de pas de vis photo : on dessine un berceau à sa forme, avec un taraudage 1/4\" dessous, pour la monter sur le bras du portique X et filmer enfin la pièce en cours d'impression.",
       "lien": "https://www.printables.com/model/786425-artillery-sidewinder-x4-x-gantry-camera-mount-sw-x",
-      "source": "Printables",
-      "createur": "waintdeir",
-      "licence": "CC BY-NC-SA",
+      "source": "Modélisation maison + bras de portique sur Printables",
+      "createur": "Gianny (berceau) et waintdeir (bras)",
+      "licence": "bras : CC BY-NC-SA",
       "matiere": "PETG",
-      "temps_estime": "environ 1 h 30",
+      "temps_estime": "environ 2 h (bras + berceau)",
       "temps_final": null,
-      "difficulte": 2,
+      "difficulte": 3,
       "reglages": [
-        "2 pièces : « NebulaMount-X4-Long_v1 » (bras de 100 mm, meilleure vue) + « NebulaScrew_v1 » (vis de la caméra)",
-        "Caméra avec pas de vis photo 1/4\" (type Logitech C920 ou Creality Nebula)",
-        "Assez de parois pour que la coque autour de la poutre X soit pleine (5 parois)",
-        "Couche 0,2 mm, sans supports"
+        "Bras : « NebulaMount-X4-Long_v1 », 5 parois, sans supports",
+        "Berceau : coque de 2 mm d'épaisseur autour de la caméra, jeu de 0,3 mm",
+        "Dessous du berceau : bossage avec taraudage 1/4\"-20 modélisé (filetage réel)",
+        "Couche 0,2 mm pour un filetage propre"
       ],
       "photos": []
     }
