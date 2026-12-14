@@ -62,14 +62,15 @@
       "createur": "Gianny (remix), waintdeir (fixation portique) et DAVAMAC (berceau Trust)",
       "licence": "fixation portique CC BY-NC-SA, berceau Trust CC0 : remix non commercial, à partager sous la même licence",
       "matiere": "PETG",
-      "temps_estime": "environ 2 h (bras + berceau)",
+      "temps_estime": "1 h 37 au trancheur (environ 60 g)",
       "temps_final": null,
       "difficulte": 3,
       "reglages": [
-        "Fixation portique : « NebulaMount-X4-Long_v1 » (Printables 786425)",
-        "Berceau caméra : support Trust (Printables 416090) ou autre selon la référence de la caméra",
-        "Assemblage dans le logiciel : couper chaque pièce, les relier par un bras de 8 mm d'épaisseur minimum",
-        "5 parois autour de la poutre X, couche 0,2 mm, supports seulement si nécessaire"
+        "Fixation portique : « NebulaMount-X4-Long_v1 » de waintdeir (Printables 786425)",
+        "Berceau caméra : support Trust de DAVAMAC (Printables 416090)",
+        "Assemblage maison : bras renforcé par des triangles entre le portique et le berceau",
+        "OrcaSlicer, profil Standard 0,28 mm, PETG",
+        "Supports arborescents organiques, « régions critiques seulement »"
       ],
       "photos": []
     }
