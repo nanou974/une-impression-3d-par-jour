@@ -54,21 +54,22 @@
     },
     {
       "date": "2026-12-15",
-      "titre": "Organiseur de bureau à compartiments",
-      "utilite": "Regroupe stylos, tournevis, cutter, pince à épiler et petites clés sur le bureau ou à côté des imprimantes, avec une poche dédiée aux ciseaux au dos.",
-      "lien": "https://www.printables.com/model/199458-desk-organizer-pen-holder",
-      "source": "Printables",
-      "createur": "Extrutim",
+      "titre": "Capot ventilé du moteur X pour Sidewinder X4 Plus",
+      "utilite": "Protège le moteur de l'axe X tout en le ventilant, et il est dessiné pour que l'extrudeur ne vienne pas taper dedans (fini le petit bruit agaçant en bout de course).",
+      "lien": "https://makerworld.com/en/models/1109148-artillery-sidewinder-x4-pro-plus-x-motor-cover",
+      "source": "MakerWorld",
+      "createur": "xCzupakabrax",
       "licence": "CC BY-NC-SA",
       "matiere": "PETG",
-      "temps_estime": "environ 2 h 30",
+      "temps_estime": "environ 1 h 15 (+10 à 20 % sur la Sidewinder)",
       "temps_final": null,
       "difficulte": 2,
       "reglages": [
-        "Une seule pièce, fichier « Desk-Organizer.stl », posée à plat",
-        "Couche 0,28 mm (profil Standard), 3 parois, remplissage 15 %",
-        "Sans supports",
-        "Pas de quincaillerie nécessaire"
+        "Fichier « X-motor cover Artillery Sidewinder X4 Pro » (compatible Plus)",
+        "PETG : mieux que le PLA près d'un moteur qui chauffe",
+        "Couche 0,2 mm, 3 parois, remplissage 15 %",
+        "Supports en « critical regions only », vérifier l'aperçu",
+        "Environ 19 g"
       ],
       "photos": []
     }
