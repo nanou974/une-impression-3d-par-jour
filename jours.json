@@ -55,21 +55,21 @@
     {
       "date": "2026-12-15",
       "type": "modelisation",
-      "titre": "Modélisation : berceau pour webcam Trust sur le portique X",
-      "utilite": "La webcam Trust à 6 LED infrarouges n'a pas de pas de vis photo : on dessine un berceau à sa forme, avec un taraudage 1/4\" dessous, pour la monter sur le bras du portique X et filmer enfin la pièce en cours d'impression.",
+      "titre": "Modélisation : support webcam Trust pour le portique X de la Sidewinder X4",
+      "utilite": "Remix maison : la fixation du portique X d'un support Sidewinder X4 combinée au berceau d'un support pour webcam Trust. La caméra suit la hauteur d'impression et filme enfin la pièce en cours.",
       "lien": "https://www.printables.com/model/786425-artillery-sidewinder-x4-x-gantry-camera-mount-sw-x",
-      "source": "Modélisation maison + bras de portique sur Printables",
-      "createur": "Gianny (berceau) et waintdeir (bras)",
-      "licence": "bras : CC BY-NC-SA",
+      "source": "Remix de deux modèles Printables",
+      "createur": "Gianny (remix), waintdeir (fixation portique) et DAVAMAC (berceau Trust)",
+      "licence": "sources CC BY-NC-SA : remix à partager sous la même licence, en citant les auteurs",
       "matiere": "PETG",
       "temps_estime": "environ 2 h (bras + berceau)",
       "temps_final": null,
       "difficulte": 3,
       "reglages": [
-        "Bras : « NebulaMount-X4-Long_v1 », 5 parois, sans supports",
-        "Berceau : coque de 2 mm d'épaisseur autour de la caméra, jeu de 0,3 mm",
-        "Dessous du berceau : bossage avec taraudage 1/4\"-20 modélisé (filetage réel)",
-        "Couche 0,2 mm pour un filetage propre"
+        "Fixation portique : « NebulaMount-X4-Long_v1 » (Printables 786425)",
+        "Berceau caméra : support Trust (Printables 416090) ou autre selon la référence de la caméra",
+        "Assemblage dans le logiciel : couper chaque pièce, les relier par un bras de 8 mm d'épaisseur minimum",
+        "5 parois autour de la poutre X, couche 0,2 mm, supports seulement si nécessaire"
       ],
       "photos": []
     }
