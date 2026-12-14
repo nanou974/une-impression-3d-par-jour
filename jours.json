@@ -54,22 +54,21 @@
     },
     {
       "date": "2026-12-15",
-      "titre": "Capot d'extrudeur ventilé pour Sidewinder X4 Plus",
-      "utilite": "Remplace ou protège le capot de l'extrudeur de la Sidewinder X4 Plus, avec une meilleure ventilation pour garder l'extrudeur au frais pendant les longues impressions.",
-      "lien": "https://www.printables.com/model/1439405-artillery-sidewinder-x4-pro-plus-extruder-cover",
+      "titre": "Organiseur de bureau à compartiments",
+      "utilite": "Regroupe stylos, tournevis, cutter, pince à épiler et petites clés sur le bureau ou à côté des imprimantes, avec une poche dédiée aux ciseaux au dos.",
+      "lien": "https://www.printables.com/model/199458-desk-organizer-pen-holder",
       "source": "Printables",
-      "createur": "Coonat",
-      "licence": "CC BY-NC",
+      "createur": "Extrutim",
+      "licence": "CC BY-NC-SA",
       "matiere": "PETG",
-      "temps_estime": "environ 2 h",
+      "temps_estime": "environ 2 h 30",
       "temps_final": null,
-      "difficulte": 3,
+      "difficulte": 2,
       "reglages": [
-        "Fichier « Artillery x4 Plus EXT case 01 »",
-        "PETG recommandé par le créateur (résiste à la chaleur de l'extrudeur)",
-        "Couche 0,2 mm, 4 parois, remplissage 25 %",
-        "Supports en mode « critical regions only », vérifier l'aperçu",
-        "Fixation : inserts filetés M3 à chaud (fer à souder)"
+        "Une seule pièce, fichier « Desk-Organizer.stl », posée à plat",
+        "Couche 0,28 mm (profil Standard), 3 parois, remplissage 15 %",
+        "Sans supports",
+        "Pas de quincaillerie nécessaire"
       ],
       "photos": []
     }
