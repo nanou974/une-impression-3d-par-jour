@@ -77,6 +77,26 @@
         "photos/2026-12-15-2.jpg",
         "photos/2026-12-15-3.jpg"
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "titre": "Capot d'extrudeur pour Sidewinder X4 Plus",
+      "utilite": "Remplace le capot d'origine de la tête d'impression, avec une meilleure ventilation et un meilleur refroidissement.",
+      "lien": "https://www.printables.com/model/1439405-artillery-sidewinder-x4-pro-plus-extruder-cover",
+      "source": "Printables",
+      "createur": "Coonat",
+      "licence": "CC BY-NC",
+      "matiere": "PETG",
+      "temps_estime": "1 h 39 au trancheur (environ 52 g)",
+      "temps_final": null,
+      "difficulte": 3,
+      "reglages": [
+        "OrcaSlicer, profil Standard 0,28 mm, PETG",
+        "Ouverture vers le haut, fond à plat sur le plateau",
+        "Supports arborescents organiques, « régions critiques seulement »",
+        "Fixation prévue par le créateur : inserts filetés M3"
+      ],
+      "photos": []
     }
   ]
 }
