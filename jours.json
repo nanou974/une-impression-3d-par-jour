@@ -88,7 +88,7 @@
       "licence": "CC BY-NC",
       "matiere": "PETG",
       "temps_estime": "1 h 39 au trancheur (environ 52 g)",
-      "temps_final": null,
+      "temps_final": "1 h 53",
       "difficulte": 3,
       "reglages": [
         "OrcaSlicer, profil Standard 0,28 mm, PETG",
