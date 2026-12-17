@@ -100,6 +100,26 @@
         "photos/2026-12-16-1.jpg",
         "photos/2026-12-16-2.jpg"
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "titre": "Boîte à outils pour Sidewinder X4 Plus",
+      "utilite": "Un rangement à empreintes pour l'outillage de l'imprimante : 4 buses, aiguilles de débouchage, clés Allen, clé en T de buse, spatule, pince coupante, ébavureur, pied à coulisse et clé USB. Deux bacs gardent les vis pendant un changement de buse.",
+      "lien": "https://www.printables.com/model/1219094-toolbox-artillery-x4-plus",
+      "source": "Printables",
+      "createur": "Gabidospi",
+      "licence": "CC BY-NC-SA",
+      "matiere": "PETG",
+      "temps_estime": "environ 2 h 30 (à confirmer au trancheur)",
+      "temps_final": null,
+      "difficulte": 2,
+      "reglages": [
+        "OrcaSlicer, profil Standard 0,28 mm, PETG",
+        "Fond à plat sur le plateau, sans supports",
+        "Utiliser le fichier 3MF du créateur pour garder l'orientation",
+        "2 ou 3 parois suffisent, remplissage 15 %"
+      ],
+      "photos": []
     }
   ]
 }
